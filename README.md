@@ -4,7 +4,7 @@ My VLSI interview notes, shared one topic a day on LinkedIn with **#8DaysOfVLSI*
 
 | Day | Topic | What's inside | Notes | Puzzle |
 |:--:|---|---|---|---|
-| 1 | Digital Electronics | Number systems, combinational and sequential logic, FSMs, timing | [Read](01-digital-electronics/digital-electronics.md) | [Try it](01-digital-electronics/puzzle.png) |
+| 1 | Digital Electronics | Number systems, combinational and sequential logic, FSMs, timing | [Read](01-digital-electronics/01-digital-electronics.md) | [Try it](01-digital-electronics/puzzle.png) |
 | 2 | Analog Electronics | Circuit basics, MOSFET, CMOS, circuit debug, PVT variation | Coming soon | |
 | 3 | HDLs | Verilog, VHDL | Coming soon | |
 | 4 | Verification | SystemVerilog, SVA | Coming soon | |
