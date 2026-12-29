@@ -222,7 +222,7 @@ There are various implicants in a K-map:
 - **Selective Prime Implicants:** the prime implicants which are neither essential nor
   redundant prime implicants (also called non-essential)
 
-![K-map with don't-cares: before, grouping and after](images/01-kmap.png)
+<img src="images/01-kmap.png" alt="K-map with don't-cares: before, grouping and after" width="420">
 
 ### Quine–McCluskey
 
@@ -266,9 +266,9 @@ NOT  = 2T
 
 ### Fan-in and fan-out
 
-![Fan-in: one gate taking 4 inputs](images/08a-fan-in.png)
+<img src="images/08a-fan-in.png" alt="Fan-in: one gate taking 4 inputs" width="400">
 
-![Fan-out: one output driving 4 gates](images/08b-fan-out.png)
+<img src="images/08b-fan-out.png" alt="Fan-out: one output driving 4 gates" width="400">
 
 **Fan-in** = how many inputs one gate accepts.
 
@@ -411,7 +411,7 @@ Cout = AB + A·Cin + B·Cin
 - Can be built from **2 half-adders + 1 OR gate**
 - Building block for subtractors, comparators, ALUs, and all arithmetic circuits
 
-![Full adder built from two half adders and an OR gate](images/09-full-adder.png)
+<img src="images/09-full-adder.png" alt="Full adder built from two half adders and an OR gate" width="480">
 
 ### Adder architectures
 
@@ -515,7 +515,7 @@ until a trigger signal makes it change.
 **Register:** a group of flip-flops used for storing and manipulating multi-bit data.
 Used for storing intermediate results, holding temporary data, buffering data, control registers.
 
-![Latch and flip-flop outputs for the same clock and D](images/02-latch-vs-flop.png)
+<img src="images/02-latch-vs-flop.png" alt="Latch and flip-flop outputs for the same clock and D" width="480">
 
 ### Latch and flip-flop types
 
@@ -579,7 +579,7 @@ independent of the clock.
 **The standard real-world fix:** *asynchronous assert, synchronous deassert*, with a small
 reset synchronizer.
 
-![Reset synchronizer: asynchronous assert, synchronous deassert](images/03-reset-synchronizer.png)
+<img src="images/03-reset-synchronizer.png" alt="Reset synchronizer: asynchronous assert, synchronous deassert" width="480">
 
 **Preset:** the mirror image of reset: instead of forcing Q to 0, it forces Q to 1. Same
 async/sync distinction, same trade-offs.
@@ -694,7 +694,7 @@ state it immediately produces that state's output and holds it steady until it m
 Mealy's straight **input-to-output combinational path can wreck timing closure**. The fix is to
 **register the Mealy output**. You get Mealy's state economy with Moore's clean timing.
 
-![Moore and Mealy state diagrams for detecting two 1s in a row](images/04-moore-vs-mealy.png)
+<img src="images/04-moore-vs-mealy.png" alt="Moore and Mealy state diagrams for detecting two 1s in a row" width="450">
 
 A **state table** is a tabular representation of an FSM, listing all possible states and the
 conditions that cause state transitions.
@@ -774,7 +774,7 @@ behaviourally indistinguishable under every possible input sequence.
 The **aperture** is the small time interval around the clock edge during which D must hold
 still for the flip-flop to capture it correctly.
 
-![Setup and hold window around the clock edge](images/05-setup-hold-window.png)
+<img src="images/05-setup-hold-window.png" alt="Setup and hold window around the clock edge" width="480">
 
 **Setup time (t_setup):** the minimum time the data input must remain stable and unchanged
 **before** the active clock edge arrives.
@@ -832,7 +832,7 @@ Setup slack = T_clock − (t_clk-q(max) + t_logic(max) + t_setup − t_skew)
 Hold  slack = (t_clk-q(min) + t_logic(min)) − (t_hold + t_skew)
 ```
 
-![Register-to-register path with setup, skew and slack](images/06-flop-to-flop-path.png)
+<img src="images/06-flop-to-flop-path.png" alt="Register-to-register path with setup, skew and slack" width="480">
 
 - **Worst Negative Slack (WNS):** the single most-violated path on the whole chip
 - **Total Negative Slack (TNS):** the sum of all negative slacks across every violating path
@@ -902,7 +902,7 @@ immediately.
 change the truth table but stays asserted during the exact transition where the original terms
 would otherwise glitch, bridging the gap.
 
-![Static-1 hazard and the consensus term that fixes it](images/07-static-1-hazard.png)
+<img src="images/07-static-1-hazard.png" alt="Static-1 hazard and the consensus term that fixes it" width="480">
 
 ---
 
